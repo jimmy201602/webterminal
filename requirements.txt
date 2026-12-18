@@ -1,4 +1,4 @@
-django==3.1.7
+django==5.2.20
 channels
 redis
 channels-redis
